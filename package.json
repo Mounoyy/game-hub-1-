@@ -1,0 +1,14 @@
+{
+  "name": "game-hub",
+  "version": "0.1.0",
+  "description": "ເວັບລວມເກມຫຼິ້ນກັບໝູ່ແບບອອນລາຍ (realtime)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/smoke.js",
+    "report": "node scripts/report.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
